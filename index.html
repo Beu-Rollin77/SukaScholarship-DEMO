@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home – SukaScholarship</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><b>Suka</b>Scholarship</a>
+  <nav>
+    <a href="index.html" aria-current="page">Beranda</a>
+    <a href="beasiswa.html">Beasiswa</a>
+    <a href="lamaran.html">Lamaran saya</a>
+  </nav>
+</div>
+</header>
+<!-- NAVBAR -->
+
+<main>
+<div class="hero"><div class="wrap">
+  <h1>Semua beasiswa, satu tempat.</h1>
+  <p class="lead">Cari beasiswa sesuai jenjang dan bidangmu, pantau tenggat, lalu kirim lamaran tanpa pindah-pindah situs.</p>
+  <form class="search" role="search" action="beasiswa.html" method="get">
+    <input name="q" type="search" placeholder="Cari nama beasiswa atau penyelenggara" aria-label="Cari beasiswa">
+    <button class="btn" type="submit">Cari</button>
+  </form>
+  <div class="stats">
+    <div><strong id="sTotal">0</strong><span>beasiswa dibuka</span></div>
+    <div><strong id="sSoon">0</strong><span>tutup dalam 60 hari</span></div>
+    <div><strong id="sSaved">0</strong><span>tersimpan</span></div>
+  </div>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Segera ditutup</h2>
+  <div class="list" id="list"></div>
+  <p class="more"><a class="btn alt" href="beasiswa.html">Lihat semua beasiswa</a></p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Cara kerja</h2>
+  <div class="how">
+    <div><b>Cari</b><p>Saring berdasarkan jenjang, tujuan, dan pendanaan.</p></div>
+    <div><b>Simpan</b><p>Tandai beasiswa incaran dan pantau sisa hari sebelum tutup.</p></div>
+    <div><b>Kirim</b><p>Isi formulir singkat, lalu lihat statusnya di halaman Lamaran saya.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">SukaScholarship – Semua beasiswa, satu tempat.</div></footer>
+<script src="data.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
